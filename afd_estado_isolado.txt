@@ -1,0 +1,9 @@
+Estado: q0* | Lê símbolo: a | Vai para: q1
+
+Estado: q1 | Lê símbolo: a | Vai para: (q2)
+
+Estado: q1 | Lê símbolo: b | Vai para: q1
+
+Estado: (q2) | Lê símbolo: b | Vai para: (q2)
+
+Estado: q3
